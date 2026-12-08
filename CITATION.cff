@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use int-llm-sql, please cite this software revision."
+type: software
+title: "Integer MicroGPT inference in SQLite (int-llm-sql)"
+authors:
+  - family-names: "Mićić"
+    given-names: "Nenad"
+    orcid: "https://orcid.org/0009-0005-6816-8621"
+repository-code: "https://github.com/nmicic/int-llm-sql"
+commit: "6353817f5cdaa295cb7a8d2cc89eb4b0d4992e5d"
+url: "https://github.com/nmicic/int-llm-sql/tree/6353817f5cdaa295cb7a8d2cc89eb4b0d4992e5d"
+license: Apache-2.0
+abstract: >-
+  A standalone SQLite shell script loads the committed MicroGPT checkpoint,
+  executes its transformer in Q16.48 arithmetic and samples 20 names.
+  The script checks its raw logits and sampled output against the C reference
+  over 122 forward passes.
+keywords:
+  - SQLite
+  - SQL
+  - MicroGPT
+  - integer inference
+  - fixed-point arithmetic
